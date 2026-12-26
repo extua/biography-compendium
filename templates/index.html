@@ -75,7 +75,9 @@
 						<div id="alphabetnav">
 							{% set surname_initial = get_taxonomy(kind="surname_initial") %}
 							{% for category in surname_initial.items %}
-							<div>{{ category.name }}</div>
+							<a href="#{{ category.name }}">
+							  <div>{{ category.name }}</div>
+							</a>
 							{% endfor %}
 						</div>
 					</section>
