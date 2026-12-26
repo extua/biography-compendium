@@ -2,7 +2,7 @@
 title = "Tony Atienza"
 date = "2017-10-10"
 [taxonomies]
-surname_initial = ["commiepedia", "a"]
+surname_initial = ["a"]
 tags = ["atienza", "tony"]
 sex = ["man"]
 [extra]
