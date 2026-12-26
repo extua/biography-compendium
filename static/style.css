@@ -44,10 +44,6 @@ h3, h4, h5, h6 {
 }
 
 /* 8. Improve line wrapping */
-p {
-    text-wrap: pretty;
-}
-
 h1, h2, h3, h4,
 h5, h6 {
     text-wrap: balance;
@@ -174,11 +170,12 @@ main {
             column-gap: 0.1em;
             text-decoration: none;
             color: inherit;
-            & div {
+            font-size: var(--text-size-lg);
+                    & div {
                 min-width: 2ch;
                 margin-inline: 0.1em;
             }
-        }
+}
     }
     }
     
