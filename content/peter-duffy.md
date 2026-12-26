@@ -5,6 +5,7 @@ authors = ["Kelvin Hopkins"]
 [taxonomies]
 surname_initial = ["d"]
 tags = ["peter", "duffy"]
+sex = ["man"]
 [extra]
 death = 2006
 sources = ["Morning Star 6th Feb 2006"]

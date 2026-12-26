@@ -4,6 +4,7 @@ date = "2013-04-27"
 [taxonomies]
 surname_initial = ["d"]
 tags = ["harry", "davies", "Labour Party"]
+sex = ["man"]
 [extra]
 birth = 1887
 +++
@@ -20,7 +21,7 @@ He joined the Communist Party in 1930 and moved to Nottingham in the hope of fin
 But the best he obtained was to become a leading activist in the National Unemployed Workers Movement.
 
 Harry also became a writer of short stories, poems, and novels.
-Extracts from his novel based on real life experiences, “Ten Lean Years: Unemployed Struggles and the National Unemployed Workers Movement in Nottingham” were only finally published in 1984.
+Extracts from his novel based on real life experiences, <cite>Ten Lean Years: Unemployed Struggles and the National Unemployed Workers Movement in Nottingham</cite> were only finally published in 1984.
 In this, he tells the story of how a benefit office was stormed by activists.
 
 From 1940 to 1951, he was an engineering industry shop steward and convenor.

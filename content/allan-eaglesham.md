@@ -4,6 +4,7 @@ date = 2008-09-19
 [taxonomies]
 surname_initial = ["e"]
 tags = ["eaglesham", "allan", "New Zealand", "CPNZ"]
+sex = ["man"]
 [extra]
 birth = 1902
 death = 1935

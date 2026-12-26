@@ -10,7 +10,7 @@ birth = 1923
 death = 1998
 +++
 
-Ashberry was born on December 16th 1923 and became a skilled engineering worker and a member of the Communist Party in Sheffield.   
+Ashberry was born on December 16th 1923 and became a skilled engineering worker and a member of the Communist Party in Sheffield. 
 
 He married in September 1956.
 

@@ -5,6 +5,7 @@ authors = ["Michael Walker"]
 [taxonomies]
 surname_initial = ["d"]
 tags = ["arthur", "davis", "Hayes"]
+sex = ["man"]
 +++
 
 Arthur Davis was a member of Hayes Communist Party, in West Middlesex, a leading member in the printers' Anti-Fascist Movement and the public relations officer for the Hayes Anglo-Soviet Committee.
