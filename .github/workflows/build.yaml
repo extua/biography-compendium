@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-26.04-arm
         
     steps:
       - name: checkout
@@ -45,3 +45,17 @@ jobs:
           
       - name: Copy built site to server
         run: rsync -e ssh -qr public/ biogserver:/var/www/html
+
+      - name: Install warcit
+        run: pip install warcit
+
+      - name: Create WARC archive of site
+        run: |
+          warcit https://grahamstevenson.me.uk/ public/
+          ls
+
+      - name: Upload WARC artifact
+        uses: actions/upload-artifact@v7
+        with:
+          path: grahamstevenson.me.uk.warc.gz
+          archive: false
