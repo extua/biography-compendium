@@ -1,5 +1,5 @@
 +++
-title = "Andy (Howard) Andrews"
+title = "Andy Andrews"
 date = "2008-09-19"
 [taxonomies]
 surname_initial = ["a"]
@@ -30,22 +30,29 @@ Some years later, discharged from the army, a member of the Independent Labour P
 He would knock on a stranger’s door, borrow a chair, stand in the middle of the street, and exclaim to passers-by the iniquities of Empire.
 
 In 1926 Andy was posted with the Jhansi Brigade, an Indian regiment, to Shanghai to protect British "interests" in China, in the run up to the April 1927 massacres of Chinese communists and trades unionists by Chiang Kai-Shek's troops, which began China’s 21-year civil war that led to the eventual victory of the Communist Party led by Mao Tse Tung.
-Andy was witness to the aftermath of a massacre: “I got the order to take some Indian troops and go to a certain place where there was this small wooden shed with the door slightly open.
-It was wedged tight when we prized it open the sight, stench and sound were unbelievable.
-Twenty to thirty bodies, all badly wounded, had been thrown inside.
-We started the work of taking the wounded out from the top of the heap, but by the time we were getting towards the bottom, the rest had died, of suffocation, or their wounds….they looked like civilians to me.” Later in the same city, he saw a homeless mother and baby frozen to death in the snow.
+Andy was witness to the aftermath of a massacre:
+
+> I got the order to take some Indian troops and go to a certain place where there was this small wooden shed with the door slightly open.
+> It was wedged tight when we prized it open the sight, stench and sound were unbelievable.
+> Twenty to thirty bodies, all badly wounded, had been thrown inside.
+> We started the work of taking the wounded out from the top of the heap, but by the time we were getting towards the bottom, the rest had died, of suffocation, or their wounds… they looked like civilians to me.
+
+Later in the same city, he saw a homeless mother and baby frozen to death in the snow.
 
 Returning to London after leaving the army and getting a job in Queen Charlotte's Hospital, he first joined the Independent Labour Party and then, in 1931, the Communist Party and the Transport and General Workers Union. By 1932 Andy was active in Willesden’s Unemployed Workers Movement- and a trades unionist when he could get work-and had joined the local Communist Party.
-His memories of that time are of confronting Mosley’s English fascists: “They used to try and come into Kilburn: but we always got enough people and saw them off: chased them out of the area.”
+His memories of that time are of confronting Mosley’s English fascists: <q>They used to try and come into Kilburn: but we always got enough people and saw them off: chased them out of the area.</q>
 
-He was to suffer a bad beating at the hands of both Blackshirt thugs and the police at the Albert Hall in March 1936: “We were scattered throughout the balcony, and at a given signal, stood up and threw anti-fascist leaflets onto the stalls below.
-There was immediate pandemonium! Blackshirt thugs came after us, and I was given one hell of a thump in the stomach, and thrown down two or three flights of stairs.
-When I crawled to the entrance, I was thumped again, except this time two policemen were standing nearby.
-One of them came over and kicked me himself, saying: ‘Serves you right!’ Despite being thrown down flights of stairs and beaten up in full view of the police, they stood by and smiled. 
+He was to suffer a bad beating at the hands of both Blackshirt thugs and the police at the Albert Hall in March 1936:
+
+> We were scattered throughout the balcony, and at a given signal, stood up and threw anti-fascist leaflets onto the stalls below.
+> There was immediate pandemonium! Blackshirt thugs came after us, and I was given one hell of a thump in the stomach, and thrown down two or three flights of stairs.
+> When I crawled to the entrance, I was thumped again, except this time two policemen were standing nearby.
+> One of them came over and kicked me himself, saying: ‘Serves you right!’
+> Despite being thrown down flights of stairs and beaten up in full view of the police, they stood by and smiled. 
 
 In August, just a few months later, Andy gave up his job as stoker in a London hospital, and volunteered for Spain by attending the London offices of the Spanish Medical Aid Committee as soon as it was formed.
 He travelled to Spain by SMAC ambulance to volunteer in the fight against Franco at the end of August 1936.
-Using his Royal Army Medical Corps training, Andy stayed in Spain for over two years, at Barcelona, Granen, and in field hospitals during some of the fiercest battles of the Civil War, including Tuerel and the Ebro. _(Pictured right in Tuerel)_ He served as a front-line hospital worker for over two years as part of the Brogie Equipe military medical team, attached to the army of the Spanish republic.
+Using his Royal Army Medical Corps training, Andy stayed in Spain for over two years, at Barcelona, Granen, and in field hospitals during some of the fiercest battles of the Civil War, including Tuerel and the Ebro. He served as a front-line hospital worker for over two years as part of the Brogie Equipe military medical team, attached to the army of the Spanish republic.
 From August 1936 to October 1938, he was engaged in medical units attached to the International and other Brigades, working with both British and other International Brigades and medical doctors such as Alex Tudor-Hart and Sinclair Loutit.
 
 In 1993 Esther Silverstein, an American university lecturer who had been a nurse in the Spanish Civil War, was asked by Jim Fryth and Sally Alexander what she remembered of her time in Spain.
@@ -59,7 +66,8 @@ These were her first thoughts:
 > From this unit Howard Andrews supplied us with laparotomy sheets, sponges, towels, dressing, gloves, gowns and masks.
 > He had one primus stove which always had a tea kettle ‘on the boil’, and from him I learned to drink strong tea with milk in it.
 > Andy was working whenever we were and if I came to get fresh supplies I was given tea and told: ‘Sit down and have your tea.
-> They can do without you for a few minutes.’ He was a serious person and his work was of the highest importance.
+> They can do without you for a few minutes.’
+> He was a serious person and his work was of the highest importance.
 
 Rosaleen Smythe was from Leicester, and worked in Spain as a hospital secretary in the same 35th Division as Andy and Esther.
 Fryth and Alexander quote from her diary:
@@ -81,7 +89,7 @@ Fryth and Alexander quote from her diary:
 > Rats run across the floor.
 > Our rations are tinned meat, chick peas and five almonds each.
 > We are afraid to undress night or day because of the bombing.
-> We have no milk, eggs or potatoes for the typhoid patients, yet owing to good nursing only 8 per cent died.”
+> We have no milk, eggs or potatoes for the typhoid patients, yet owing to good nursing only 8 per cent died.
 > 
 > Andy is a jewel.
 > He has organised the stretcher-bearers and sees to the sanitation, the little there is.
