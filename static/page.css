@@ -82,11 +82,11 @@ h5, h6 {
     
     /* Basic colours */
     --background: light-dark(
-      oklch(0.99 0.02 85),
-      oklch(0.1 0.02 205)
+      oklch(0.99 0.01 85),
+      oklch(0.1 0.02 85)
       );
     --text-body: light-dark(
-      oklch(0.1 0.02 85),
+      oklch(0.1 0.02 205),
       oklch(0.99 0.02 205)
       );
 }
