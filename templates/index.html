@@ -19,7 +19,23 @@
 		<header>
 			<h1>{{ config.title }}</h1>
 		</header>
-		<div id="page-wrap">
+		<aside>
+				<h1>About</h1>
+				<section>
+					Graham Stevenson
+				</section>
+				<nav>
+					<h1>Navigation</h1>
+					<section>
+						<div id="alphabetnav">
+							{% set surname_initial = get_taxonomy(kind="surname_initial") %}
+							{% for category in surname_initial.items %}
+							<a href="#{{ category.name }}">{{ category.name }}</a>
+							{% endfor %}
+						</div>
+					</section>
+				</nav>
+			</aside>
 			<main>
 				{% set surname_initial = get_taxonomy(kind="surname_initial") %}
 				{% for category in surname_initial.items %}
@@ -64,25 +80,6 @@
 				</ul>
 				{% endfor %}
 			</main>
-			<aside>
-				<h1>About</h1>
-				<section>
-					Graham Stevenson
-				</section>
-				<nav>
-					<h1>Navigation</h1>
-					<section>
-						<div id="alphabetnav">
-							{% set surname_initial = get_taxonomy(kind="surname_initial") %}
-							{% for category in surname_initial.items %}
-							<a href="#{{ category.name }}">
-							  <div>{{ category.name }}</div>
-							</a>
-							{% endfor %}
-						</div>
-					</section>
-				</nav>
-			</aside>
 
 			<footer>
 				<section>©
@@ -100,7 +97,6 @@
 					{% else %}
 					and this is a development build{% endif %}.</section>
 			</footer>
-		</div>
 		<script type="speculationrules">{{ load_data(path="static/speculation_rules.json", format="plain") | safe }}</script>
 	</body>
 </html>
