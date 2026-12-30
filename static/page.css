@@ -99,13 +99,16 @@ body {
     background-color: light-dark(#fffdfa, #000604);
 }
 
-header h1 {
-    font-size: var(--text-size-5xl);
-    text-align: center;
-    padding-block-end: 0.2em;
-}
-
-@media (width < 60em) {
+hgroup {
+        text-align: center;
+        margin-block-end: var(--sizing-gap-1g);
+    & h1 {
+        font-size: var(--text-size-5xl);
+        margin-block-end: var(--sizing-gap-base);
+    }
+    & span#aka {
+        color: alpha(from inherit / 95%);
+    }
 }
 
 main {
@@ -138,3 +141,4 @@ footer {
     justify-content: space-between;
     align-items: center;
 }
+
